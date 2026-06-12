@@ -1,0 +1,26 @@
+{
+  "name": "aiatelier",
+  "owner": {
+    "name": "AI Atelier",
+    "url": "https://aiatelier-jp.com"
+  },
+  "metadata": {
+    "description": "AI Atelier が無料配布する Claude Code スキル集。AIを、仕事に。"
+  },
+  "plugins": [
+    {
+      "name": "pro-research",
+      "source": "./plugins/pro-research",
+      "description": "テーマやURLを渡すと、一次情報の収集→裏取り→反証→ファクトチェックまで行い、出典URL・確信度ラベル・判断表付きの構造化レポートを出力する本格リサーチスキル（AI Atelier Research Loop）。",
+      "version": "1.0.0",
+      "author": { "name": "AI Atelier", "url": "https://aiatelier-jp.com" }
+    },
+    {
+      "name": "think-partner",
+      "source": "./plugins/think-partner",
+      "description": "考え事・アイデア出し・意思決定を「壁打ち」で深める思考パートナー。すぐ答えず鋭い問いで引き出し、高次レンズで選択肢を提示し、暫定結論まで構造化する（AI Atelier Thinking Loop）。",
+      "version": "1.0.0",
+      "author": { "name": "AI Atelier", "url": "https://aiatelier-jp.com" }
+    }
+  ]
+}

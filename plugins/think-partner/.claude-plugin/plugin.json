@@ -1,0 +1,7 @@
+{
+  "name": "think-partner",
+  "description": "考え事・アイデア出し・意思決定・悩みの整理を「壁打ち」で深める思考パートナースキル。すぐ答えを出さず鋭い問いで引き出し、盲点を突き、高次レンズで選択肢・視点を提示し、暫定結論まで構造化する（AI Atelier Thinking Loop）。",
+  "version": "1.0.0",
+  "author": { "name": "AI Atelier", "url": "https://aiatelier-jp.com" },
+  "homepage": "https://tools.aiatelier-jp.com/think"
+}

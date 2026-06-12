@@ -1,0 +1,7 @@
+{
+  "name": "pro-research",
+  "description": "テーマやURLを渡すと、一次情報の収集→裏取り→反証→ファクトチェックまで行い、出典URL・確信度ラベル・判断表付きの構造化レポートを出力する本格リサーチスキル。海外は現地語で検索し、出力前に主要ファクトを1回検証する（AI Atelier Research Loop）。",
+  "version": "1.0.0",
+  "author": { "name": "AI Atelier", "url": "https://aiatelier-jp.com" },
+  "homepage": "https://tools.aiatelier-jp.com/research"
+}
